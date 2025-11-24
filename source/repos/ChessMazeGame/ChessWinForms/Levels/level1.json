@@ -1,0 +1,23 @@
+{
+  "Id": 1,
+  "Name": "Level 1",
+  "Rows": 7,
+  "Columns": 7,
+  "Start": {
+    "Row": 0,
+    "Column": 0
+  },
+  "End": {
+    "Row": 6,
+    "Column": 6
+  },
+  "Pieces": [
+    [ "bR", "wR", "bB", "wR", "bB", "bR", "wR" ],
+    [ "wB", "bR", "wN", "wN", "bN", "wN", "wB" ],
+    [ "wB", "bN", "wN", "wN", "bR", "wN", "bB" ],
+    [ "wR", "bN", "bB", "bR", "bB", "wN", "wR" ],
+    [ "wN", "bN", "bR", "bN", "bR", "bN", "bN" ],
+    [ "bN", "wB", "wN", "wN", "bN", "bB", "bR" ],
+    [ "bB", "wB", "bB", "wB", "wB", "wB", "wR" ]
+  ]
+}

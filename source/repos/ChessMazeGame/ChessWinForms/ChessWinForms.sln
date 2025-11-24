@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChessWinForms", "ChessWinForms.csproj", "{3C57112F-4A4F-4F68-9013-9269982B7119}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChessMazeGame", "ChessMazeGame\ChessMazeGame.csproj", "{1CC11607-1C22-4D5A-833E-B109AB40948F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChessWpf", "..\ChessWpf\ChessWpf.csproj", "{75E5F9A0-4657-4B05-8683-AB8190E6FECD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3C57112F-4A4F-4F68-9013-9269982B7119}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C57112F-4A4F-4F68-9013-9269982B7119}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C57112F-4A4F-4F68-9013-9269982B7119}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C57112F-4A4F-4F68-9013-9269982B7119}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CC11607-1C22-4D5A-833E-B109AB40948F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CC11607-1C22-4D5A-833E-B109AB40948F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CC11607-1C22-4D5A-833E-B109AB40948F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CC11607-1C22-4D5A-833E-B109AB40948F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75E5F9A0-4657-4B05-8683-AB8190E6FECD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75E5F9A0-4657-4B05-8683-AB8190E6FECD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75E5F9A0-4657-4B05-8683-AB8190E6FECD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75E5F9A0-4657-4B05-8683-AB8190E6FECD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AAAC3F64-5183-4B1C-BC3B-CBCECCF2BA89}
+	EndGlobalSection
+EndGlobal

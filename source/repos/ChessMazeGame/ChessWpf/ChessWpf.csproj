@@ -1,0 +1,96 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Levels\level1.json" />
+    <None Remove="Levels\level2.json" />
+    <None Remove="Levels\level3.json" />
+    <None Remove="Levels\level4.json" />
+    <None Remove="Levels\level5.json" />
+    <None Remove="Levels\level6.json" />
+    <None Remove="Resources\Images\black-bishop.png" />
+    <None Remove="Resources\Images\black-king.png" />
+    <None Remove="Resources\Images\black-knight.png" />
+    <None Remove="Resources\Images\black-pawn.png" />
+    <None Remove="Resources\Images\black-queen.png" />
+    <None Remove="Resources\Images\black-rook.png" />
+    <None Remove="Resources\Images\white-bishop.png" />
+    <None Remove="Resources\Images\white-king.png" />
+    <None Remove="Resources\Images\white-knight.png" />
+    <None Remove="Resources\Images\white-pawn.png" />
+    <None Remove="Resources\Images\white-queen.png" />
+    <None Remove="Resources\Images\white-rook.png" />
+    <None Remove="Resources\Sounds\winSound.wav" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Levels\level2.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Levels\level1.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Levels\level3.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Levels\level4.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Levels\level5.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Levels\level6.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Sounds\winSound.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite.Core" Version="9.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ChessWinForms\ChessMazeGame\ChessMazeGame.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\Images\black-bishop.png" />
+    <Resource Include="Resources\Images\black-king.png" />
+    <Resource Include="Resources\Images\black-knight.png" />
+    <Resource Include="Resources\Images\black-pawn.png" />
+    <Resource Include="Resources\Images\black-queen.png" />
+    <Resource Include="Resources\Images\black-rook.png" />
+    <Resource Include="Resources\Images\white-bishop.png" />
+    <Resource Include="Resources\Images\white-king.png" />
+    <Resource Include="Resources\Images\white-knight.png" />
+    <Resource Include="Resources\Images\white-pawn.png" />
+    <Resource Include="Resources\Images\white-queen.png" />
+    <Resource Include="Resources\Images\white-rook.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Update="Views\MainWindow.xaml">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Page>
+  </ItemGroup>
+
+</Project>

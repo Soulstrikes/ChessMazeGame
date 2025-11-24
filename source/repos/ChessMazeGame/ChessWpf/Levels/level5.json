@@ -1,0 +1,22 @@
+{
+  "Id": 5,
+  "Name": "Level 5",
+  "Rows": 6,
+  "Columns": 6,
+  "Start": {
+    "Row": 0,
+    "Column": 0
+  },
+  "End": {
+    "Row": 5,
+    "Column": 5
+  },
+  "Pieces": [
+    [ "wR", "bB", "wR", "bR", "wB", "wN" ],
+    [ "bN", "bN", "wN", "bR", "wB", "bR" ],
+    [ "wB", "wR", "bB", "bN", "bR", "wR" ],
+    [ "wB", "bB", "bB", "wR", "wR", "wR" ],
+    [ "bB", "bB", "bN", "wN", "bN", "bB" ],
+    [ "wR", "wR", "bR", "wB", "bR", "bR" ]
+  ]
+}
